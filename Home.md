@@ -1,1 +1,1 @@
-Welcome to the PostMeetupsToBlogUsingAzure wiki! Updated again third
+Welcome to the PostMeetupsToBlogUsingAzure wiki!
